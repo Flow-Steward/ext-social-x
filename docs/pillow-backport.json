@@ -1,0 +1,63 @@
+{
+  "advisory": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+  "upstream_fix": "https://github.com/python-pillow/Pillow/commit/f1d7ae17507a9131ee5f7599dd045a6ef4d40e08",
+  "source": {
+    "filename": "pillow-13.0.0.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz",
+    "sha256": "cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510"
+  },
+  "patch_sha256": "3076e1cf7fc0062d8ab96f027643603efced5e54df3702f786eedfcc2b0bdfa8",
+  "version": "13.0.0.post1+flowsteward.1",
+  "public_base_version": "13.0.0",
+  "wheels": [
+    {
+      "upstream": {
+        "filename": "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "url": "https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca"
+      },
+      "backport": {
+        "filename": "pillow-13.0.0.post1+flowsteward.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "sha256": "0b3857a6418eda5612f05bf37879097fb74cfed106703c0c6d3e7376702ed911",
+        "glibc": [
+          [
+            2,
+            2,
+            5
+          ],
+          [
+            2,
+            27
+          ]
+        ],
+        "module_sha256": "d27ec1a2b4462dcbea17c21da2a0285a6de30c51edbd4e3d2c1f080daf62e84a",
+        "source_sha256": "d697d3af7939a965bd9d1d8778b4e5a65d9393cbaa9b74f8146e1f6a3de7d1dc",
+        "builder": "quay.io/pypa/manylinux_2_28_x86_64@sha256:70ef1f19865cfe172f19bc340a8937d119f29a00822803ae3f1880a6e5ae4de7"
+      }
+    },
+    {
+      "upstream": {
+        "filename": "pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "url": "https://files.pythonhosted.org/packages/3b/bb/9e30e8ed18c20800ee327a12107d5249ad8dc444867b3adfcc21654e3c71/pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "sha256": "8bf295fe459343bc6093c8e5e0df60bfa189e0fcb775a22e2c2488fdeccc6c0d"
+      },
+      "backport": {
+        "filename": "pillow-13.0.0.post1+flowsteward.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+        "sha256": "b46db27aad20ab464946b6396ec60e77ed6e5cc30d26e9e595f01699d0e174c4",
+        "glibc": [
+          [
+            2,
+            17
+          ],
+          [
+            2,
+            27
+          ]
+        ],
+        "module_sha256": "255108805c5e50473cae7ae338f6a5aa9aad053fefe39284fae5baddff8ac876",
+        "source_sha256": "d697d3af7939a965bd9d1d8778b4e5a65d9393cbaa9b74f8146e1f6a3de7d1dc",
+        "builder": "quay.io/pypa/manylinux_2_28_aarch64@sha256:1f465d74b21124b939ef162897c89b92d97d287e3e82480618edd5a9ae5126a6"
+      }
+    }
+  ]
+}
