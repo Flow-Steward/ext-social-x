@@ -4,7 +4,7 @@ lifecycle:
   data_migrations: []
 extension_id: flowsteward.x
 kind: tool_provider
-version: 1.0.2
+version: 1.0.3
 display_name: X
 description: Publish article announcements on X and handle direct replies in reviewed workflows.
 vendor:
@@ -192,10 +192,10 @@ runtime:
     artifact_policies: contracts/artifact_policies.yaml
 python_requirements:
 - name: pillow
-  version: 13.0.0
+  version: 13.0.0.post1+flowsteward.1
   hashes:
-  - sha256:42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca
-  - sha256:8bf295fe459343bc6093c8e5e0df60bfa189e0fcb775a22e2c2488fdeccc6c0d
+  - sha256:0b3857a6418eda5612f05bf37879097fb74cfed106703c0c6d3e7376702ed911
+  - sha256:b46db27aad20ab464946b6396ec60e77ed6e5cc30d26e9e595f01699d0e174c4
 - name: setuptools
   version: 84.2.1
   hashes:
